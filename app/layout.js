@@ -1,19 +1,32 @@
-import './globals.css';
+import "./globals.css";
 
 export const metadata = {
-  title: 'Moksh Shah — Full Stack Developer',
-  description: 'Portfolio of Moksh Shah — BTech CSE student & Full Stack Developer from Surat, India.',
-  keywords: ['Moksh Shah', 'Full Stack Developer', 'React', 'Next.js', 'Node.js', 'Python', 'Surat', 'Portfolio'],
-  authors: [{ name: 'Moksh Shah', url: 'mailto:shahmoksh7@gmail.com' }],
+  title: "Moksh Shah — Full-Stack Engineer",
+  description:
+    "Portfolio of Moksh Shah, a B.Tech CSE student building web, mobile, and AI-integrated products in Surat, India.",
+  keywords: [
+    "Moksh Shah",
+    "Full-Stack Engineer",
+    "React",
+    "Next.js",
+    "React Native",
+    "Flutter",
+    "Python",
+    "AI Integration",
+    "Surat",
+    "Portfolio",
+  ],
+  authors: [{ name: "Moksh Shah", url: "mailto:shahmoksh7@gmail.com" }],
   openGraph: {
-    title: 'Moksh Shah — Full Stack Developer',
-    description: 'BTech CSE student & Full Stack Developer from Surat, India.',
-    type: 'website',
+    title: "Moksh Shah — Full-Stack Engineer",
+    description:
+      "B.Tech CSE student building web, mobile, and AI-integrated products from Surat, India.",
+    type: "website",
   },
 };
 
 export const viewport = {
-  width: 'device-width',
+  width: "device-width",
   initialScale: 1,
 };
 
@@ -22,7 +35,11 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap"
           rel="stylesheet"

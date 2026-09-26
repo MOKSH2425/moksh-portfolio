@@ -1,16 +1,18 @@
 # ✨ Moksh Shah — Portfolio v3
 
-**Stack:** Next.js 14 · CSS Modules · GSAP · Dark Gradient / Premium Purple
+**Stack:** Next.js 16 · React 18 · CSS Modules · GSAP
 
 ---
 
 ## 🚀 Quick Start
 
 ```bash
-npm install
+npm ci
 npm run dev
-# → http://localhost:3000
+# http://localhost:3000
 ```
+
+Run `npm run lint` for ESLint checks and `npm run build` for a production build.
 
 ---
 
@@ -26,64 +28,51 @@ components/
   Navbar/            → Sticky glass navbar, scroll spy, mobile drawer
   Hero/              → Gradient mesh, typewriter, stats, socials
   About/             → Bio, photo card, info chips
+  Experience/        → React Native internship and Flutter freelance delivery
   Skills/            → Glass skill cards
   Projects/          → 3D tilt cards, featured layout
   Education/         → Animated timeline
   Contact/           → Info card + clean form
   Footer/            → Brand, nav links, contact
-  ui/SectionBadge/   → Reusable pill badge
+  ui/                 → Immersive background, particles, badges, marquee, contact shortcut
 
 constants/
-  index.js           → ALL data (nav, skills, projects, education, socials)
+  index.js           → Active nav, experience, skills, projects, education, and social data
+  nav.js              → Re-export of active navigation data
+  projects.js         → Older project dataset retained for reference
+  skills.js           → Older skill dataset retained for reference
 
 hooks/
-  useGSAP.js         → useReveal + useRevealEl scroll hooks
-  useTypewriter.js   → Typewriter effect
+  useGSAP.js          → Scroll-triggered reveal hook
+  useTypewriter.js    → Animated role text
 
 styles/
-  variables.css      → All design tokens
+  variables.css      → Design tokens imported by app/globals.css
 ```
 
 ---
 
 ## ✏️ Personalise
 
-| What              | Where                       |
-|-------------------|-----------------------------|
-| All content/data  | `constants/index.js`        |
-| Typed roles       | `hooks/useTypewriter.js`    |
-| Colors            | `styles/variables.css`      |
-| SEO               | `app/layout.js`             |
-| Social + GitHub links | `constants/index.js` → `SOCIALS` |
+| What                     | Where                            |
+| ------------------------ | -------------------------------- |
+| Page content             | `constants/index.js`             |
+| Typed roles              | `hooks/useTypewriter.js`         |
+| Colors and layout tokens | `styles/variables.css`           |
+| SEO metadata             | `app/layout.js`                  |
+| Social links             | `constants/index.js` → `SOCIALS` |
 
 ---
 
-## 🖼 Add Your Photo
+## Photo and Resume
 
-1. Add photo → `public/assets/img/moksh.jpg`
-2. In `About.jsx` replace `photoInner` div with:
-```jsx
-<img src="/assets/img/moksh.jpg" alt="Moksh Shah" className={styles.photo} />
-```
-3. Add to `About.module.css`:
-```css
-.photo { width:100%; height:100%; object-fit:cover; border-radius:var(--radius-lg); }
-```
+The About section uses `public/assets/img/moksh.jpg`. The resume download uses `public/assets/CV_WEBDEV_MOKSH_FULLSTACK.pdf`.
 
 ---
 
-## 📬 Wire up Contact Form (Formspree)
+## Contact Form
 
-1. Sign up at [formspree.io](https://formspree.io) → copy your Form ID
-2. In `Contact.jsx`, replace the fake timeout with:
-```js
-const res = await fetch('https://formspree.io/f/YOUR_ID', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify(Object.fromEntries(new FormData(formRef.current))),
-});
-setStatus(res.ok ? 'sent' : '');
-```
+The form posts to the Formspree endpoint configured in `components/Contact/Contact.jsx`. Replace that URL to use a different Formspree form. Required-field validation and success or failure feedback are included.
 
 ---
 

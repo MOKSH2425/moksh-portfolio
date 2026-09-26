@@ -1,52 +1,52 @@
-'use client';
-import { useEffect, useRef, useState } from 'react';
-import { PROJECTS } from '@/constants/index';
-import { useReveal } from '@/hooks/useGSAP';
-import SectionBadge from '@/components/ui/SectionBadge/SectionBadge';
-import ProjectModal from './ProjectModal';
-import styles from './Projects.module.css';
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { PROJECTS } from "@/constants/index";
+import { useReveal } from "@/hooks/useGSAP";
+import SectionBadge from "@/components/ui/SectionBadge/SectionBadge";
+import ProjectModal from "./ProjectModal";
+import styles from "./Projects.module.css";
 
 const BADGE_COLORS = {
-  'AI / ML':    styles.badgePurple,
-  'Full Stack': styles.badgeBlue,
-  'Frontend':   styles.badgeIndigo,
+  "AI / ML": styles.badgePurple,
+  "Full Stack": styles.badgeBlue,
+  Frontend: styles.badgeIndigo,
 };
 
-function ProjectCard({ project, index, onOpen }) {
+function ProjectCard({ project, onOpen }) {
   const cardRef = useRef(null);
 
   useEffect(() => {
     const card = cardRef.current;
     if (!card) return;
     const onMove = (e) => {
-      const r  = card.getBoundingClientRect();
-      const rx = ((e.clientY - r.top  - r.height / 2) / r.height) * 6;
-      const ry = ((e.clientX - r.left - r.width  / 2) / r.width ) * -6;
+      const r = card.getBoundingClientRect();
+      const rx = ((e.clientY - r.top - r.height / 2) / r.height) * 6;
+      const ry = ((e.clientX - r.left - r.width / 2) / r.width) * -6;
       card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(6px)`;
     };
-    const onLeave = () => { card.style.transform = ''; };
-    card.addEventListener('mousemove', onMove);
-    card.addEventListener('mouseleave', onLeave);
+    const onLeave = () => {
+      card.style.transform = "";
+    };
+    card.addEventListener("mousemove", onMove);
+    card.addEventListener("mouseleave", onLeave);
     return () => {
-      card.removeEventListener('mousemove', onMove);
-      card.removeEventListener('mouseleave', onLeave);
+      card.removeEventListener("mousemove", onMove);
+      card.removeEventListener("mouseleave", onLeave);
     };
   }, []);
 
   return (
-    <div
+    <article
       ref={cardRef}
-      className={`${styles.card} ${project.featured ? styles.cardFeatured : ''} glassCard`}
-      onClick={() => onOpen && onOpen(project)}
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => { if (e.key === 'Enter') onOpen && onOpen(project); }}
+      className={`${styles.card} ${project.featured ? styles.cardFeatured : ""} glassCard`}
     >
       {/* Number */}
       <span className={styles.num}>0{project.id}</span>
 
       {/* Badge */}
-      <span className={`${styles.badge} ${BADGE_COLORS[project.badge] || styles.badgeBlue}`}>
+      <span
+        className={`${styles.badge} ${BADGE_COLORS[project.badge] || styles.badgeBlue}`}
+      >
         {project.badge}
       </span>
 
@@ -58,17 +58,27 @@ function ProjectCard({ project, index, onOpen }) {
 
       {/* Stack */}
       <div className={styles.stack}>
-        {project.tags.map(t => <span key={t} className={styles.tag}>{t}</span>)}
+        {project.tags.map((t) => (
+          <span key={t} className={styles.tag}>
+            {t}
+          </span>
+        ))}
       </div>
 
       {/* Links */}
       <div className={styles.links}>
+        <button
+          type="button"
+          className={styles.linkBtn}
+          onClick={() => onOpen(project)}
+        >
+          <i className="fa-solid fa-circle-info" /> Details
+        </button>
         <a
           href={project.live}
           target="_blank"
           rel="noreferrer"
           className={`${styles.linkBtn} ${styles.linkLive}`}
-          onClick={(e) => e.stopPropagation()}
         >
           <i className="fa-solid fa-arrow-up-right-from-square" /> Live Demo
         </a>
@@ -76,13 +86,17 @@ function ProjectCard({ project, index, onOpen }) {
 
       {/* Glow orb for featured */}
       {project.featured && <div className={styles.featuredGlow} aria-hidden />}
-    </div>
+    </article>
   );
 }
 
 export default function Projects() {
   const headRef = useReveal({ from: { opacity: 0, y: 36 }, stagger: 0.1 });
-  const gridRef = useReveal({ from: { opacity: 0, y: 52 }, stagger: 0.1, start: 'top 86%' });
+  const gridRef = useReveal({
+    from: { opacity: 0, y: 52 },
+    stagger: 0.1,
+    start: "top 86%",
+  });
 
   const [showAll, setShowAll] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
@@ -101,13 +115,14 @@ export default function Projects() {
             Things I&apos;ve <span className="gradText">built</span>
           </h2>
           <p className="sectionSub">
-            Real projects with real code — from ML pipelines to full-stack platforms.
+            Real projects with real code — from ML pipelines to full-stack
+            platforms.
           </p>
         </div>
 
         <div ref={gridRef} className={styles.grid}>
-          {displayedProjects.map((p, i) => (
-            <ProjectCard key={p.id} project={p} index={i} onOpen={openProject} />
+          {displayedProjects.map((p) => (
+            <ProjectCard key={p.id} project={p} onOpen={openProject} />
           ))}
         </div>
 
@@ -118,7 +133,7 @@ export default function Projects() {
         {PROJECTS.length > 4 && (
           <div className={styles.more}>
             <button className="btnGhost" onClick={() => setShowAll(!showAll)}>
-              {showAll ? 'Show Less' : 'View More Projects'}
+              {showAll ? "Show Less" : "View More Projects"}
             </button>
           </div>
         )}
