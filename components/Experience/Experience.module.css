@@ -129,6 +129,35 @@
   color: var(--purple-light);
 }
 
+.storeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: var(--radius-sm);
+  background: rgba(56, 189, 248, 0.08);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s var(--ease-spring);
+}
+
+.storeLink:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.13);
+}
+
+.storeLink i {
+  color: var(--blue-accent);
+  font-size: 0.95rem;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

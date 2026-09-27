@@ -29,7 +29,15 @@ export default function Experience() {
 
         <div ref={entriesRef} className={styles.timeline}>
           {EXPERIENCE.map(
-            ({ period, role, organization, summary, highlights, tags }) => (
+            ({
+              period,
+              role,
+              organization,
+              summary,
+              highlights,
+              tags,
+              storeUrl,
+            }) => (
               <article key={role} className={styles.entry}>
                 <div className={styles.marker} aria-hidden="true">
                   <span className={styles.dot} />
@@ -51,6 +59,20 @@ export default function Experience() {
                       <li key={highlight}>{highlight}</li>
                     ))}
                   </ul>
+                  {storeUrl && (
+                    <a
+                      className={styles.storeLink}
+                      href={storeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i
+                        className="fa-brands fa-google-play"
+                        aria-hidden="true"
+                      />
+                      View on Google Play
+                    </a>
+                  )}
                   <div className={styles.tags}>
                     {tags.map((tag) => (
                       <span key={tag} className={styles.tag}>

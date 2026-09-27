@@ -19,6 +19,8 @@ export const EXPERIENCE = [
       "Built expense-summary PDF export and app-wide dark and light themes for the production release.",
     ],
     tags: ["React Native", "Android", "PDF Export", "Dark / Light Mode"],
+    storeUrl:
+      "https://play.google.com/store/apps/details?id=com.knotpaid.atinfotech&hl=en-US",
   },
   {
     period: "Jun 2026",
