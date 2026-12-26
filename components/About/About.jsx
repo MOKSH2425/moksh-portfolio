@@ -28,9 +28,9 @@ export default function About() {
           <div ref={leftRef} className={styles.left}>
             <SectionBadge>About Me</SectionBadge>
             <h2 className="sectionTitle">
-              Crafting code that
+              Practice first,
               <br />
-              <span className="gradText">solves real problems</span>
+              <span className="gradText">then code</span>
             </h2>
             <p className={styles.bio}>
               Hey! I&apos;m <strong>Moksh Shah</strong>, a B.Tech CSE student

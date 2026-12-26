@@ -2,41 +2,41 @@
   DESIGN TOKENS — active portfolio theme
   ============================================================ */
 :root {
-  --bg-base: #07071a;
-  --bg-surface: rgba(13, 13, 43, 0.72);
-  --bg-card: rgba(12, 14, 36, 0.52);
-  --bg-card-hover: rgba(20, 23, 54, 0.66);
+  --bg-base: #081715;
+  --bg-surface: rgba(14, 36, 32, 0.72);
+  --bg-card: rgba(15, 38, 34, 0.52);
+  --bg-card-hover: rgba(23, 54, 47, 0.66);
 
-  --purple: #7c3aed;
-  --purple-light: #a78bfa;
-  --purple-dim: #4c1d95;
-  --indigo: #4f46e5;
-  --indigo-light: #818cf8;
-  --blue-accent: #38bdf8;
+  --purple: #2f8f75;
+  --purple-light: #9fd8c0;
+  --purple-dim: #17483c;
+  --indigo: #1f6f63;
+  --indigo-light: #d9d9a0;
+  --blue-accent: #f2b45a;
   --gold: #f59e0b;
 
-  --grad-brand: linear-gradient(135deg, #7c3aed, #4f46e5);
-  --grad-text: linear-gradient(135deg, #a78bfa 0%, #818cf8 50%, #38bdf8 100%);
+  --grad-brand: linear-gradient(135deg, #2f8f75, #1f6f63);
+  --grad-text: linear-gradient(135deg, #9fd8c0 0%, #d9d9a0 50%, #f2b45a 100%);
   --grad-hero: radial-gradient(
     ellipse 80% 60% at 50% -10%,
-    rgba(124, 58, 237, 0.35) 0%,
+    rgba(47, 143, 117, 0.35) 0%,
     transparent 70%
   );
   --grad-card: linear-gradient(
     135deg,
-    rgba(124, 58, 237, 0.12),
+    rgba(47, 143, 117, 0.12),
     rgba(15, 23, 42, 0.5) 48%,
-    rgba(56, 189, 248, 0.06)
+    rgba(242, 180, 90, 0.06)
   );
   --grad-section: linear-gradient(
     180deg,
     transparent,
-    rgba(124, 58, 237, 0.04),
+    rgba(47, 143, 117, 0.04),
     transparent
   );
 
-  --glass-border: 1px solid rgba(167, 139, 250, 0.16);
-  --glass-border-hover: 1px solid rgba(167, 139, 250, 0.34);
+  --glass-border: 1px solid rgba(159, 216, 192, 0.16);
+  --glass-border-hover: 1px solid rgba(159, 216, 192, 0.34);
 
   --text-primary: #f1f5f9;
   --text-secondary: #94a3b8;
@@ -54,8 +54,8 @@
   --radius-lg: 24px;
 
   --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
-  --shadow-glow: 0 0 40px rgba(124, 58, 237, 0.2);
-  --shadow-purple: 0 8px 32px rgba(124, 58, 237, 0.25);
+  --shadow-glow: 0 0 40px rgba(47, 143, 117, 0.2);
+  --shadow-purple: 0 8px 32px rgba(47, 143, 117, 0.25);
 
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
   --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);

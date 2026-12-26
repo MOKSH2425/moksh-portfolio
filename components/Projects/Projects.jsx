@@ -112,11 +112,10 @@ export default function Projects() {
         <div ref={headRef} className={styles.head}>
           <SectionBadge>Projects</SectionBadge>
           <h2 className="sectionTitle">
-            Things I&apos;ve <span className="gradText">built</span>
+            What the practice <span className="gradText">produced</span>
           </h2>
           <p className="sectionSub">
-            Real projects with real code — from ML pipelines to full-stack
-            platforms.
+            Open a project to see what it does and how it is built.
           </p>
         </div>
 

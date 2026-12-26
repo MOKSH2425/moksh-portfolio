@@ -55,7 +55,7 @@ textarea {
 
 /* ─── SELECTION ──────────────────────────── */
 ::selection {
-  background: rgba(124, 58, 237, 0.4);
+  background: rgba(47, 143, 117, 0.4);
   color: #fff;
 }
 
@@ -90,12 +90,12 @@ textarea {
     transform var(--dur) var(--ease-spring);
 }
 .glassCard:hover {
-  border-color: rgba(167, 139, 250, 0.28);
+  border-color: rgba(159, 216, 192, 0.28);
   background: linear-gradient(
     135deg,
-    rgba(124, 58, 237, 0.15),
+    rgba(47, 143, 117, 0.15),
     rgba(15, 23, 42, 0.62) 48%,
-    rgba(56, 189, 248, 0.08)
+    rgba(242, 180, 90, 0.08)
   );
   box-shadow: var(--shadow-glow);
 }
@@ -136,7 +136,7 @@ main {
 .btnPrimary:hover {
   opacity: 0.88;
   transform: translateY(-2px);
-  box-shadow: 0 12px 40px rgba(124, 58, 237, 0.4);
+  box-shadow: 0 12px 40px rgba(47, 143, 117, 0.4);
 }
 
 .btnGhost {
@@ -159,7 +159,7 @@ main {
 }
 .btnGhost:hover {
   color: var(--purple-light);
-  border-color: rgba(167, 139, 250, 0.4);
+  border-color: rgba(159, 216, 192, 0.4);
   transform: translateY(-2px);
 }
 
@@ -291,3 +291,16 @@ main {
     transform: rotate(360deg);
   }
 }
+
+/* Breathing rings: 4s in, 6s out */
+.breath { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; overflow: hidden; }
+.breath span { grid-area: 1 / 1; width: min(48vw, 420px); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(159, 216, 192, 0.35); animation: breathe 10s ease-in-out infinite; }
+.breath span:nth-child(2) { width: min(70vw, 620px); animation-delay: 0.3s; opacity: 0.6; }
+.breath span:nth-child(3) { width: min(92vw, 820px); animation-delay: 0.6s; opacity: 0.3; }
+@keyframes breathe { 0%, 100% { transform: scale(0.82); } 40% { transform: scale(1.08); } }
+/* A thread that follows the reader down the story */
+@supports (animation-timeline: scroll()) {
+  body::after { content: ""; position: fixed; top: 0; left: 0; width: 3px; height: 100%; background: linear-gradient(#9fd8c0, #f2b45a); transform-origin: top; animation: thread linear; animation-timeline: scroll(); z-index: 1000; pointer-events: none; }
+}
+@keyframes thread { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .breath span { animation: none; } }

@@ -74,9 +74,9 @@ export default function ParticleCanvas() {
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fillStyle = p.hue === 'cyan'
           ? `rgba(103, 232, 249, ${p.alpha})`
-          : `rgba(167, 139, 250, ${p.alpha})`;
+          : `rgba(159, 216, 192, ${p.alpha})`;
         ctx.shadowBlur  = 10;
-        ctx.shadowColor = p.hue === 'cyan' ? '#67e8f9' : '#a78bfa';
+        ctx.shadowColor = p.hue === 'cyan' ? '#67e8f9' : '#9fd8c0';
         ctx.fill();
         ctx.shadowBlur = 0;
       });

@@ -5,8 +5,8 @@
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(1200px circle at 18% 8%, rgba(124, 58, 237, 0.2), transparent 46%),
-    radial-gradient(900px circle at 86% 12%, rgba(56, 189, 248, 0.18), transparent 44%),
+    radial-gradient(1200px circle at 18% 8%, rgba(47, 143, 117, 0.2), transparent 46%),
+    radial-gradient(900px circle at 86% 12%, rgba(242, 180, 90, 0.18), transparent 44%),
     linear-gradient(180deg, #050518 0%, #06091d 42%, #030511 100%);
   isolation: isolate;
 }
@@ -16,9 +16,9 @@
   position: absolute;
   inset: -20%;
   background:
-    radial-gradient(circle at 24% 28%, rgba(167, 139, 250, 0.16), transparent 24%),
-    radial-gradient(circle at 70% 38%, rgba(56, 189, 248, 0.12), transparent 25%),
-    radial-gradient(circle at 46% 74%, rgba(79, 70, 229, 0.16), transparent 26%);
+    radial-gradient(circle at 24% 28%, rgba(159, 216, 192, 0.16), transparent 24%),
+    radial-gradient(circle at 70% 38%, rgba(242, 180, 90, 0.12), transparent 25%),
+    radial-gradient(circle at 46% 74%, rgba(31, 111, 99, 0.16), transparent 26%);
   filter: blur(36px);
   opacity: calc(0.68 + (var(--phase) * 0.18));
   transform: translate3d(calc(var(--mx) * -14px), calc(var(--my) * -10px), 0);
@@ -52,7 +52,7 @@
   height: 38rem;
   top: -12rem;
   left: -10rem;
-  background: radial-gradient(circle, rgba(124, 58, 237, 0.34), transparent 65%);
+  background: radial-gradient(circle, rgba(47, 143, 117, 0.34), transparent 65%);
   transform: translate3d(calc(var(--mx) * -18px), calc(var(--my) * -12px), 0);
   animation: floatOne 14s ease-in-out infinite;
 }
@@ -62,7 +62,7 @@
   height: 34rem;
   right: -10rem;
   top: 14vh;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.26), transparent 68%);
+  background: radial-gradient(circle, rgba(242, 180, 90, 0.26), transparent 68%);
   transform: translate3d(calc(var(--mx) * 16px), calc(var(--my) * 10px), 0);
   animation: floatTwo 16s ease-in-out infinite;
 }
@@ -72,7 +72,7 @@
   height: 42rem;
   left: 28%;
   bottom: -24rem;
-  background: radial-gradient(circle, rgba(79, 70, 229, 0.24), transparent 68%);
+  background: radial-gradient(circle, rgba(31, 111, 99, 0.24), transparent 68%);
   opacity: calc(0.24 + (var(--phase) * 0.2));
   animation: floatThree 20s ease-in-out infinite;
 }
@@ -81,9 +81,9 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(167, 139, 250, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(56, 189, 248, 0.045) 1px, transparent 1px),
-    radial-gradient(circle at 1px 1px, rgba(167, 139, 250, 0.18) 1px, transparent 0);
+    linear-gradient(rgba(159, 216, 192, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 180, 90, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 1px 1px, rgba(159, 216, 192, 0.18) 1px, transparent 0);
   background-size: 72px 72px, 72px 72px, 28px 28px;
   mask-image: radial-gradient(ellipse 82% 76% at 50% 36%, black 0%, transparent 78%);
   -webkit-mask-image: radial-gradient(ellipse 82% 76% at 50% 36%, black 0%, transparent 78%);
@@ -96,7 +96,7 @@
   inset: 0;
   background:
     repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 7px),
-    linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.08), transparent);
+    linear-gradient(90deg, transparent, rgba(242, 180, 90, 0.08), transparent);
   opacity: 0.16;
   animation: scanDrift 9s linear infinite;
 }
@@ -140,8 +140,8 @@
 @media (max-width: 768px) {
   .stage {
     background:
-      radial-gradient(780px circle at 20% 4%, rgba(124, 58, 237, 0.2), transparent 48%),
-      radial-gradient(680px circle at 92% 14%, rgba(56, 189, 248, 0.15), transparent 48%),
+      radial-gradient(780px circle at 20% 4%, rgba(47, 143, 117, 0.2), transparent 48%),
+      radial-gradient(680px circle at 92% 14%, rgba(242, 180, 90, 0.15), transparent 48%),
       linear-gradient(180deg, #050518 0%, #05071a 48%, #030511 100%);
   }
 

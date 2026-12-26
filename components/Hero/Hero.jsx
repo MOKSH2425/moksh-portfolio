@@ -37,6 +37,9 @@ export default function Hero() {
   return (
     <section className={styles.hero} id="home" ref={heroRef}>
       <div className={styles.heroShade} aria-hidden />
+      <div className="breath" aria-hidden>
+        <span /><span /><span />
+      </div>
 
       <div className={`container ${styles.content}`}>
         {/* Availability badge */}

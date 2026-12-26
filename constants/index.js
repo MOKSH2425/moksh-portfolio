@@ -52,6 +52,9 @@ export const PROJECTS = [
       "Built a conflict-aware slot picker, cancellation refund calculation, and live booking cards with format validation. Deployed on Vercel with GitHub Actions CI/CD for automated builds and previews.",
     tags: ["React", "Node.js", "MongoDB", "JWT", "RBAC", "GitHub Actions"],
     badge: "Full Stack",
+    problem: "Customers need to see which turf slots are free and book one without clashing with someone else.",
+    decision: "Checking availability before saving is not enough, because two requests can both pass the check. A unique MongoDB index on turf, date and start time, limited to confirmed bookings, lets the database reject the second one. Cancelled slots open up again.",
+    result: "The losing request gets a clear 409 message, and Socket.io marks the slot as booked for others viewing that date. Payment is simulated.",
     live: "https://turf-booking-tan.vercel.app",
     featured: true,
   },
@@ -69,12 +72,12 @@ export const PROJECTS = [
   },
   {
     id: 3,
-    title: "SmartMed — AI-Powered Disease Predictor",
+    title: "SmartMed — Symptom Guidance App",
     description:
-      "Trained classification models for 40–60 diseases, achieving 70–80% accuracy, and served predictions through a Flask REST API consumed by a web frontend.",
+      "A symptom checker that matches plain-language input against a medical catalog, with accounts and appointment features.",
     details:
-      "Connected the Python ML pipeline to a deployable web interface, covering model training, evaluation, and API-based prediction delivery.",
-    tags: ["Python", "scikit-learn", "Flask", "pandas"],
+      "The deployed version uses weighted rule-based scoring on a Node.js backend and states that it is educational support, not a diagnosis.",
+    tags: ["React", "Node.js", "Express"],
     badge: "AI / ML",
     live: "https://smartmed-fullstack.vercel.app/",
     featured: false,
