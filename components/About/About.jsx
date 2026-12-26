@@ -44,6 +44,13 @@ export default function About() {
               Python-based ML and AI integration.
             </p>
 
+            <p className={styles.bio}>
+              Away from the keyboard, I have practised yoga for over 13 years,
+              competed at state and national level and served as a competition
+              judge. I also hold a degree in Ancient Yogic Science and Research
+              from VNSGU.
+            </p>
+
             <div className={styles.traits}>
               {TRAITS.map((t) => (
                 <span key={t} className={styles.traitChip}>

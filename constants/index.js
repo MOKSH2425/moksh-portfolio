@@ -36,105 +36,10 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-  {
-    category: "Languages",
-    icon: "fa-code",
-    items: [
-      "JavaScript (ES6+)",
-      "TypeScript",
-      "Python",
-      "HTML5",
-      "CSS3",
-      "Dart",
-    ],
-    highlight: true,
-  },
-  {
-    category: "Frontend · Web",
-    icon: "fa-window-maximize",
-    items: [
-      "React.js",
-      "Next.js",
-      "Tailwind CSS",
-      "Framer Motion",
-      "GSAP",
-      "ScrollReveal",
-      "Spline",
-    ],
-    highlight: true,
-  },
-  {
-    category: "Frontend · Mobile",
-    icon: "fa-mobile-screen-button",
-    items: ["React Native", "Android", "iOS", "Flutter", "Dart"],
-    highlight: true,
-  },
-  {
-    category: "Backend & APIs",
-    icon: "fa-server",
-    items: [
-      "Node.js",
-      "Express.js",
-      "REST API Design",
-      "JWT Authentication",
-      "RBAC",
-    ],
-    highlight: true,
-  },
-  {
-    category: "Databases",
-    icon: "fa-database",
-    items: [
-      "MongoDB",
-      "MySQL",
-      "Firebase",
-      "Schema Design",
-      "Query Optimization",
-      "Real-Time Listeners",
-    ],
-    highlight: true,
-  },
-  {
-    category: "DevOps & Tools",
-    icon: "fa-screwdriver-wrench",
-    items: [
-      "Git",
-      "GitHub Actions",
-      "Vercel",
-      "Render",
-      "Railway",
-      "Netlify",
-      "Docker (Basic)",
-      "Postman",
-    ],
-    highlight: false,
-  },
-  {
-    category: "AI / ML",
-    icon: "fa-brain",
-    items: [
-      "scikit-learn",
-      "pandas",
-      "NumPy",
-      "Matplotlib",
-      "Flask",
-      "Model Training & Evaluation",
-    ],
-    highlight: false,
-  },
-  {
-    category: "Familiar With",
-    icon: "fa-compass",
-    items: [
-      "GraphQL",
-      "Django",
-      "AWS Basics",
-      "Supabase",
-      "Figma",
-      "Automations",
-    ],
-    highlight: false,
-  },
+  { category: "Web", icon: "fa-window-maximize", highlight: true, items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Tailwind CSS'] },
+  { category: "Mobile", icon: "fa-mobile-screen-button", highlight: true, items: ['React Native', 'Flutter', 'Dart'] },
+  { category: "Backend & Data", icon: "fa-server", highlight: true, items: ['Node.js', 'Express', 'MongoDB', 'Firebase', 'MySQL', 'JWT & RBAC'] },
+  { category: "Machine Learning", icon: "fa-brain", highlight: true, items: ['Python', 'scikit-learn', 'pandas', 'Flask'] },
 ];
 
 export const PROJECTS = [

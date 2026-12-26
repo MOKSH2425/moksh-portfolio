@@ -1,11 +1,9 @@
 "use client";
 import { useEffect, useRef } from "react";
-import { useTypewriter } from "@/hooks/useTypewriter";
 import { SOCIALS } from "@/constants/index";
 import styles from "./Hero.module.css";
 
 export default function Hero() {
-  const typed = useTypewriter();
   const heroRef = useRef(null);
 
   useEffect(() => {
@@ -46,24 +44,19 @@ export default function Hero() {
 
         {/* Main heading */}
         <h1 className={styles.headingWrap}>
-          <span className={styles.heading}>Hi, I&apos;m</span>
-          <span className={`${styles.heading} ${styles.headingName}`}>
-            Moksh Shah
+          <span className={styles.heading} style={{ fontSize: "clamp(2.4rem, 6vw, 4.6rem)" }}>
+            I ship web and mobile
+          </span>
+          <span className={`${styles.heading} ${styles.headingName}`} style={{ fontSize: "clamp(2.4rem, 6vw, 4.6rem)" }}>
+            products end to end.
           </span>
         </h1>
 
-        {/* Typed role */}
-        <div className={styles.sub}>
-          <span className={styles.subStatic}>I&apos;m a&nbsp;</span>
-          <span className={styles.typed}>{typed}</span>
-          <span className={styles.caret}>|</span>
-        </div>
+        <div className={styles.sub}>I&apos;m Moksh Shah, a full-stack developer in Surat.</div>
 
-        {/* Description */}
         <p className={styles.desc}>
-          Full-stack engineer building web and mobile products from interface
-          and APIs through data, authentication, and deployment, with
-          Python-based ML and AI integration experience.
+          From interface and APIs to data, authentication and deployment,
+          with Python-based machine learning experience.
         </p>
 
         {/* CTA buttons */}
@@ -81,7 +74,7 @@ export default function Hero() {
           {[
             { val: "8+", label: "App Screens Shipped" },
             { val: "2", label: "Mobile Products" },
-            { val: "2027", label: "B.Tech CSE" },
+            { val: "13+", label: "Years of Yoga Practice" },
           ].map(({ val, label }) => (
             <div key={label} className={styles.statItem}>
               <span className={styles.statVal}>{val}</span>

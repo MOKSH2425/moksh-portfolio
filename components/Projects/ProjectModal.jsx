@@ -87,6 +87,19 @@ export default function ProjectModal({ project, onClose }) {
             </p>
           )}
 
+          {[
+            ["The problem", project.problem],
+            ["A hard decision", project.decision],
+            ["The result", project.result],
+          ].map(([heading, text]) =>
+            text ? (
+              <div key={heading} style={{ marginTop: "1rem" }}>
+                <h4>{heading}</h4>
+                <p className={styles.desc}>{text}</p>
+              </div>
+            ) : null,
+          )}
+
           <div className={styles.modalTags}>
             {project.tags?.map((t) => (
               <span key={t} className={styles.tag}>

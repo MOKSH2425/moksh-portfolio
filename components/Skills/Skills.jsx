@@ -19,11 +19,10 @@ export default function Skills() {
         <div ref={headRef} className={styles.head}>
           <SectionBadge>Tech Stack</SectionBadge>
           <h2 className="sectionTitle">
-            Tools I&apos;ve <span className="gradText">mastered</span>
+            What I <span className="gradText">work with</span>
           </h2>
           <p className="sectionSub">
-            A curated set of technologies I use to build modern, scalable
-            products from front to back.
+            The tools behind the projects and products on this page.
           </p>
         </div>
 
