@@ -1,4 +1,5 @@
 "use client";
+import TreePose from "./TreePose";
 import Image from "next/image";
 import { useReveal } from "@/hooks/useGSAP";
 import SectionBadge from "@/components/ui/SectionBadge/SectionBadge";
@@ -44,6 +45,7 @@ export default function About() {
               Python-based ML and AI integration.
             </p>
 
+            <TreePose />
             <p className={styles.bio}>
               Away from the keyboard, I have practised yoga for over 13 years,
               competed at state and national level and served as a competition

@@ -304,3 +304,11 @@ main {
 }
 @keyframes thread { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 @media (prefers-reduced-motion: reduce) { .breath span { animation: none; } }
+
+/* Tree pose draws itself as it scrolls into view */
+.tree { display: block; width: min(220px, 60%); margin: 1.5rem auto; }
+@supports (animation-timeline: view()) {
+  .tree g > * { stroke-dasharray: 1; animation: draw linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
+}
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .tree g > * { animation: none; } }
